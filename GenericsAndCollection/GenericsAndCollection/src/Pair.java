@@ -27,5 +27,15 @@ public class Pair<T, V>{
         this.y = y;
     }
 
+    public static <S> void doSomething(S x)
+    {
+        System.out.println(x);
+    }
+
+//    public int addSum()
+//    {
+//        return x.intValue()+y.intValue();
+//    }
+
 
 }

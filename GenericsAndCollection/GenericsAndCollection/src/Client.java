@@ -16,5 +16,7 @@ public class Client {
 
         System.out.println(p1.getX());
         System.out.println(p1.getY());
+
+        Pair.doSomething("Darshan"); //Calling static genric method
     }
 }
